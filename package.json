@@ -1,0 +1,24 @@
+{
+  "name": "unit_converter",
+  "version": "1.0.0",
+  "description": "Extensible unit conversion engine for Node.js",
+  "main": "./src/index.js",
+  "exports": {".": "./src/index.js"},
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "test:coverage": "c8 node --test",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "engines": {"node": ">=20"},
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "c8": "^12.0.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Custom Unit Converter",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "dev",
+  "workspaceFolder": "/workspace",
+  "shutdownAction": "stopCompose",
+  "customizations": {"vscode": {"extensions": ["dbaeumer.vscode-eslint"]}}
+}

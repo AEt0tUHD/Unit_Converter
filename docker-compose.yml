@@ -1,0 +1,10 @@
+services:
+  dev:
+    build: .
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - node_modules:/workspace/node_modules
+    command: sh -c "npm install && npm test"
+volumes:
+  node_modules:
